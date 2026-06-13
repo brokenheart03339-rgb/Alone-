@@ -1,0 +1,15 @@
+MEMMOVE_CHK // Day Ban
+_STRCPY_CHK // 10 Years 
+_MEMCPY_CHK // Volition 
+MKDIR // Termination 
+MALLOC // offline 10 years 
+GETPID // Kill Ban
+STRLEN // Online 10 Years 
+ANDROID_LOG_PRINT
+ANOSDKSETUSERINFO
+ANOSDKIOCLTOLD
+
+case 16 // Crash fix + Ingame crash fixer  
+case 23 // Disable integrity check (permanent)
+case 35, 36, 49 // Fix Month Ban
+case 38 // Termination
